@@ -2,7 +2,7 @@
 requires = [
   "marko==1.0.2",
   "ruamel.yaml==0.17.21",
-  "setuptools==75.8.0",
+  "setuptools==83.0.0",
   "wheel==0.45.1",
 ]
 
@@ -25,7 +25,7 @@ dependencies = [
   "pycryptodome==3.21.0",
   "remerkleable==0.1.28",
   "ruamel.yaml==0.17.21",
-  "setuptools==75.8.0",
+  "setuptools==83.0.0",
   "trie==3.0.1",
 ]
 
